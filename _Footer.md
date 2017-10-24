@@ -1,0 +1,1 @@
+<code>life is short</code>
